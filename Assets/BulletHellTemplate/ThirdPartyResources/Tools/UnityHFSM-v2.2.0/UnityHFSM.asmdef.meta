@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 810f54f43f696374fb3b49d45b461274
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/UnityHFSM.asmdef
+  uploadId: 816960

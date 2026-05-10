@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8218751cd09d0b8409d18dac3a5e0ad1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UI/BossIconMinimap.prefab
+  uploadId: 816960

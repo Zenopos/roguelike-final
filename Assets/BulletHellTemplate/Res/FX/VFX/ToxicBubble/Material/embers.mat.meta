@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 964de8be8b718fd49b4015219e20bb05
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/ToxicBubble/Material/embers.mat
+  uploadId: 816960

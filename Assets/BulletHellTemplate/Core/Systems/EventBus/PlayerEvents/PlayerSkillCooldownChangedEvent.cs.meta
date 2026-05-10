@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 7d779f1609f82854fa9b8b8281feafb6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerSkillCooldownChangedEvent.cs
+  uploadId: 816960

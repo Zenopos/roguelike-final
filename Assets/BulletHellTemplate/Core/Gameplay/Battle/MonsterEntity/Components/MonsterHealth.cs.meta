@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 4eae9c184958d5a4695247eb08ad56f0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterEntity/Components/MonsterHealth.cs
+  uploadId: 816960

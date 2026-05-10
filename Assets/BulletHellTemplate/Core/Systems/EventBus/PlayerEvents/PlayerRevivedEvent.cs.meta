@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b1ce327f8cee25042b7116fccd04af13
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerRevivedEvent.cs
+  uploadId: 816960

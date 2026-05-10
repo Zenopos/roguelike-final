@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 97c0c274a9350784f81f5c7dfdf5b5a2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Backend/BackendAPI.prefab
+  uploadId: 816960

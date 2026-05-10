@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c7a0dd1687af9d843b3739d5c2595293
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/Mailbox/MailRewardEntry.cs
+  uploadId: 816960

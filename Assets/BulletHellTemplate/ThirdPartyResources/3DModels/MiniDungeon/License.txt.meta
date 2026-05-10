@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4185358239424a949912e06cc5f1783c
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/License.txt
+  uploadId: 816960

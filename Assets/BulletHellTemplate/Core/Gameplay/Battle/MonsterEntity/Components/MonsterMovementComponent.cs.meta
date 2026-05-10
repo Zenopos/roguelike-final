@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9bf7422a0e3bfa04eb67785ed5619173
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterEntity/Components/MonsterMovementComponent.cs
+  uploadId: 816960

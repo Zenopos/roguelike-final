@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a6f0838cf7a5ed14e8935a156e40bb69
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonGunner/Models/Materials/Color.mat
+  uploadId: 816960

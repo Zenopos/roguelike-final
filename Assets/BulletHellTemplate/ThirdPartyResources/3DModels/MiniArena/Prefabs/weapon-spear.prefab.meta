@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 72f0f9bf523bb594a9a55e5d0eb281c4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Prefabs/weapon-spear.prefab
+  uploadId: 816960

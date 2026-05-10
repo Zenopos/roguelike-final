@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 767beb9929ef47068dd78d4e4d82c6c9
+timeCreated: 1653295312
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Runtime/MsgPack/Serialization/Serializers/EnumSerializer.cs
+  uploadId: 816960

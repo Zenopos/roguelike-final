@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: d57ba530cdc14db5b5cac872c64cdbde
+timeCreated: 1653295312
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Runtime/MsgPack/Serialization/MessagePack/UnknownMsgPackExtentionTypeException.cs
+  uploadId: 816960

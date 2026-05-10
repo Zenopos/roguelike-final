@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 63fcbcdf8ccf3594e8e4e40e56f89fc4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/GameData/ShopData/ShopGold1.asset
+  uploadId: 816960

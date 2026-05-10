@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cd41817852453104d94fb5807249ce8e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Multiplayer/Resources/PlayerDeathEntry.prefab
+  uploadId: 816960

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c07b7d01113c4e847a5eec7bdf96d3be
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/EventBus.cs
+  uploadId: 816960

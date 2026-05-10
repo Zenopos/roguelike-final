@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 571b768bc52ea544280fc1b8cfcb68da
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/GameData/ShopData/ShopDataItems/Armor/ShopInventoryArmor
+    2.asset
+  uploadId: 816960

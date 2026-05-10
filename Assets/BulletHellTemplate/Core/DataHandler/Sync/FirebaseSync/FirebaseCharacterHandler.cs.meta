@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 336d25f56be311f4781b0b8417fa2f29
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/FirebaseSync/FirebaseCharacterHandler.cs
+  uploadId: 816960

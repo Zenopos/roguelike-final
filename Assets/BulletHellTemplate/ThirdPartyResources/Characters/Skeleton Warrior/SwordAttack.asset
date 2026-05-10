@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4671126b13736444b0b5a6cd6a27e68, type: 3}
+  m_Name: SwordAttack
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 9cff6367cf7a04b44abcf9c416826de2, type: 3}
+  iconEvolved: {fileID: 21300000, guid: 9cff6367cf7a04b44abcf9c416826de2, type: 3}
+  frameEvolved: {fileID: 21300000, guid: 80258322b9918f54a8754bf40528de3f, type: 3}
+  skillName: Stun Ball
+  skillNameTranslated: []
+  skillDescription: Throws an Orb that stuns enemies
+  skillDescriptionTranslated: []
+  damageType: {fileID: 11400000, guid: e7627ee3db721c14bb74474f025caa06, type: 2}
+  cooldown: 5
+  delayToLaunch: 0
+  delayToMove: 0
+  canRotateWhileStopped: 0
+  autoAttackDelay: 1
+  manaCost: 0
+  AimMode: 0
+  damageEntityPrefab: {fileID: 6784418925830046769, guid: 82e8cc92d86696e4aae403c7c60d8702,
+    type: 3}
+  spawnEffect: {fileID: 2703960052037390760, guid: 0dad39f8f6dcc994393519eddf3ffd87,
+    type: 3}
+  spawnAudio: {fileID: 8300000, guid: 476c4e63abcb0f34abbf7c40bcdea701, type: 3}
+  playSpawnAudioEaShot: 0
+  skillAudio: {fileID: 8300000, guid: e9ef1cc86f61b304685f6fc8c6a449f5, type: 3}
+  playSkillAudioEaShot: 0
+  playSkillAudioAfter: 0.15
+  HitEffect: {fileID: 2229347667842700779, guid: 709fe9e2bea0d3c4e9af33a457096119,
+    type: 3}
+  HitAudio: {fileID: 8300000, guid: f99f91b90171ec1448a4ec4eea05dbf5, type: 3}
+  rangeIndicatorType: 0
+  radialIndicatorSettings:
+    radiusArea: 0
+    useCastIndicator: 0
+  radialAoEIndicatorSettings:
+    radiusMaxRange: 0
+    radiusArea: 0
+    useCastIndicator: 0
+  arrowIndicatorSettings:
+    arrowSize: {x: 0, y: 0, z: 0}
+    useCastIndicator: 0
+  coneIndicatorSettings:
+    ConeSize: {x: 0, y: 0, z: 0}
+    useCastIndicator: 0
+  launchType: 0
+  airStrikeHeight: 0
+  isRotateToEnemy: 1
+  rotateDuration: 1
+  destroyOnFirstHit: 0
+  sizeChangeConfig:
+    enableSizeChange: 0
+    initialSizeX: 1
+    finalSizeX: 1
+    sizeChangeTimeX: 0
+    initialSizeY: 1
+    finalSizeY: 1
+    sizeChangeTimeY: 0
+    initialSizeZ: 1
+    finalSizeZ: 1
+    sizeChangeTimeZ: 0
+  isHpLeech: 1
+  explodeOnDestroy: 0
+  explodeDamageEntity: {fileID: 0}
+  explodeEntitySettings:
+    baseDamage: 0
+    attackerDamageRate: 0
+    canCauseCriticalDamage: 0
+    speed: 0
+    lifeTime: 0
+    isEvolved: 0
+  isMultiShot: 0
+  shots: 1
+  angle: 0
+  delay: 0.1
+  isAdvancedMultiShot: 0
+  playAnimationEaShot: 0
+  shotWaves: []
+  shotWavesEvolved: []
+  isOrbital: 0
+  orbitalDistance: 2.2
+  isRicochet: 0
+  isBoomerangSkill: 0
+  maxDistance: 0
+  isDash: 1
+  isReverseDash: 0
+  dashSpeed: 10
+  dashDuration: 0.5
+  advancedDashSettings:
+    enableAdvancedDash: 0
+    AnimationTriggerEachDash: 0
+    dashWaves: 1
+    delayBetweenWaves: 0
+    dashMode: 0
+    dashSpeed: 10
+    dashDuration: 0.3
+  isMelee: 1
+  applySlow: 0
+  slowPercent: 0
+  slowDuration: 0
+  applyKnockback: 0
+  knockbackDistance: 1.1
+  knockbackDuration: 0.125
+  applyStun: 0
+  stunDuration: 1
+  applyDOT: 0
+  dotAmount: 0
+  dotDuration: 0
+  receiveHeal: 0
+  healAmount: 0
+  receiveShield: 0
+  shieldAmount: 200
+  shieldDuration: 2
+  receiveMoveSpeed: 0
+  moveSpeedAmount: 0
+  moveSpeedDuration: 0
+  receiveAttackSpeed: 0
+  attackSpeedAmount: 0
+  attackSpeedDuration: 0
+  receiveDefense: 0
+  defenseAmount: 0
+  defenseDuration: 0
+  receiveDamage: 0
+  damageAmount: 0
+  damageDuration: 0
+  isInvincible: 0
+  invincibleDuration: 1
+  receiveSlow: 0
+  receiveSlowAmount: 0
+  receiveSlowDuration: 0
+  evolvedDamageEntityPrefab: {fileID: 6784418925830046769, guid: 82e8cc92d86696e4aae403c7c60d8702,
+    type: 3}
+  evolveChanges: 0
+  shotsEvolved: 0
+  angleEvolved: 30
+  delayEvolved: 0
+  skillLevels:
+  - baseDamage: 35
+    attackerDamageRate: 0.5
+    canCauseCriticalDamage: 1
+    speed: 0
+    lifeTime: 0.5
+    isEvolved: 0
+  - baseDamage: 35
+    attackerDamageRate: 0.75
+    canCauseCriticalDamage: 1
+    speed: 0
+    lifeTime: 0.5
+    isEvolved: 0
+  - baseDamage: 35
+    attackerDamageRate: 1
+    canCauseCriticalDamage: 1
+    speed: 0
+    lifeTime: 0.5
+    isEvolved: 1
+  requireStatForEvolve: {fileID: 11400000, guid: 15e68327d77feed498096f09ea362fb5,
+    type: 2}

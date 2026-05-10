@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4bc47c77f3b63424487bd9f6c58aac91
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UI/UIGameplayMobile_.prefab
+  uploadId: 816960

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: deffb8482a7e9664285bd70842f56d7b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Survival/PosionDamage.prefab
+  uploadId: 816960

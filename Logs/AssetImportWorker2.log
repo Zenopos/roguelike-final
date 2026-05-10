@@ -1,0 +1,530 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy" at "2026-05-09T21:31:17.40929Z"
+Built from '6000.4/staging' branch; Version is '6000.4.5f1 (cc83ebd631f8) revision 13403115'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32694 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-05-09T21:31:17Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.5f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/avjoy/Unity chat/My project (7)
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+61403
+-licensingIpc
+LicenseClient-avjoy
+-force-d3d12
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/avjoy/Unity chat/My project (7)
+C:/Users/avjoy/Unity chat/My project (7)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [23616]  Target information:
+
+Player connection [23616]  * "[IP] 192.168.1.184 [Port] 0 [Flags] 2 [Guid] 1175455136 [EditorId] 1175455136 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IKRKR4Q) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23616] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23616] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 40.62 ms, found 7 plugins.
+Initialize engine version: 6000.4.5f1 (cc83ebd631f8)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/avjoy/Unity chat/My project (7)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1080 Ti (ID=0x1b06)
+    Vendor:          NVIDIA
+    VRAM:            11107 MB
+    App VRAM Budget: 10339 MB
+    Driver:          32.0.15.8228
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56432
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-avjoy"
+[Licensing::IpcConnector] LicenseClient-avjoy channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy-6000.4.5" at "2026-05-09T21:31:19.0822647Z"
+CodeReloadManager initialized
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22688, path: "C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              85e732b2df624a31bf962b39c9ab6903
+  Correlation Id:          19cbb230400ace324500176a74a2de20
+  External correlation Id: 8322563116272773449
+  Machine Id:              s70GH0EdDp5iQfszxcqQmISU8Lo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-avjoy-6000.4.5" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy-6000.4.5-notifications" at "2026-05-09T21:31:19.0914023Z"
+[Licensing::Module] Licensing Background thread has ended after 1.68s
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475964330828-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.011549 seconds.
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.578 seconds
+Domain Reload Profiling: 1309ms
+	BeginReloadAssembly (185ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (131ms)
+	LoadAllAssembliesAndSetupDomain (328ms)
+		LoadAssemblies (180ms)
+		AnalyzeDomain (313ms)
+			TypeCache.Refresh (311ms)
+				TypeCache.ScanAssembly (290ms)
+	FinalizeReload (578ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (96ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (163ms)
+			ProcessInitializeOnLoadMethodAttributes (107ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.EditorTests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.Tests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Toonshader.EditorTests.dll at Library/ScriptAssemblies/Unity.Toonshader.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Apple.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Apple.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.AppleMacos.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.AppleMacos.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Security.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Security.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.WinRT.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.WinRT.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Symbol file LoadedFromMemory is not a mono symbol file
+Refreshing native plugins compatible for Editor in 9.95 ms, found 7 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 7.14 ms, found 7 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.327 seconds
+Domain Reload Profiling: 2824ms
+	BeginReloadAssembly (287ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (55ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (118ms)
+	LoadAllAssembliesAndSetupDomain (1017ms)
+		LoadAssemblies (675ms)
+		AnalyzeDomain (493ms)
+			TypeCache.Refresh (337ms)
+				TypeCache.ScanAssembly (309ms)
+			BuildScriptInfoCaches (135ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (1327ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			BeforeProcessingInitializeOnLoad (212ms)
+			ProcessInitializeOnLoadAttributes (523ms)
+			ProcessInitializeOnLoadMethodAttributes (338ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 6.06 ms, found 7 plugins.
+Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8207 unused Assets / (10.1 MB). Loaded Objects now: 8820.
+Memory consumption went from 166.5 MB to 156.4 MB.
+Total: 17.883100 ms (FindLiveObjects: 0.757600 ms CreateObjectMapping: 0.496600 ms MarkObjects: 12.506500 ms  DeleteObjects: 4.120200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 5513.611229 seconds.
+  path: Assets/Firebase/Plugins/iOS/Firebase.App.pdb
+  importAddress: Guid(e96748f6edd2467b95622dee98523c65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/iOS/Firebase.App.pdb using Guid(e96748f6edd2467b95622dee98523c65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1153eb8f43cc46a6705e54556f36e67c') in 0.0652277 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17637e197e3e87f4259b95f430f3474b DependenciesID=81a2ece81d7bf071fe6bb81556a7802d StaticDependenciesID=729753a0cbb817483a2e68351a8a9abe 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-app-unity
+  importAddress: Guid(036cce06a1ef1eb439ae0daaf346b391) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-app-unity using Guid(036cce06a1ef1eb439ae0daaf346b391) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fdeca9179ed6e571ae4fe429003c975b') in 0.0252096 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42614b24bb31596942ac19ad981d6cbc DependenciesID=203ceb51c5e1bc1f4a23e59944b17ab1 StaticDependenciesID=46ade9ecb0df3236a562b047e6f86184 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_database.png
+  importAddress: Guid(3eea7b558c67b48e18acf3c278392e3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_database.png using Guid(3eea7b558c67b48e18acf3c278392e3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ca223bc1518fdde8d2201d0801e34258') in 0.053577 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07ee55e65d511c4f9e91d9872f6da3ee DependenciesID=b0c5e1091f2f6fb7ddaaf25caa6cbf76 StaticDependenciesID=c23653143842521cbf5c53f1af9003de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Firebase/Plugins/Firebase.Platform.dll
+  importAddress: Guid(7d3eec03d7e241a48941e038118c5e6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/Firebase.Platform.dll using Guid(7d3eec03d7e241a48941e038118c5e6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cb8cea19238a3ccc9e3f2ad354827a81') in 0.0192499 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76acedca421eed3a7a2e6fa487a39d95 DependenciesID=939425882902f6b4882db4b9dfdf5d6d StaticDependenciesID=2663c47d03da3c35e874a2920031604e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_analytics.png
+  importAddress: Guid(dc218b335b1d14cd5ae532f65042d829) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_analytics.png using Guid(dc218b335b1d14cd5ae532f65042d829) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '07395b6c8808c726f703ce5338047112') in 0.0091776 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69f3b17e3b153d9a3eedda1766891221 DependenciesID=6a48ee26fa7a29a46d7c9d10807a51f9 StaticDependenciesID=7df5c4b758962158585388bfb9d82e5b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Editor Default Resources/Firebase/firebase_lockup.png
+  importAddress: Guid(9f058f25e8e2d47cfb894951d4d7e48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/firebase_lockup.png using Guid(9f058f25e8e2d47cfb894951d4d7e48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0e92e98a304569b9d7d55841d1a14356') in 0.0095542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ddbd5e75d96bd846e4719eb03db2e03 DependenciesID=3572d9ec9df984044b7196b859911d9e StaticDependenciesID=4f47af96362935407431e5c411f87919 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Firebase/Plugins/Firebase.Firestore.dll
+  importAddress: Guid(9bbe20a4d3384138ba2bb7a01a78dfd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/Firebase.Firestore.dll using Guid(9bbe20a4d3384138ba2bb7a01a78dfd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '13996251f6bf58c2de19b055907d3f52') in 0.0055057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4aba515ff07e789c37b9262b59b6d68 DependenciesID=f0ebe366b949faabf26af68edff04862 StaticDependenciesID=009f4275da05bb1abb047806ce95494f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/13.10.0
+  importAddress: Guid(1c0f8f6cf459a5d4b8817f8735e665dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/13.10.0 using Guid(1c0f8f6cf459a5d4b8817f8735e665dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e71a482f3f4d79a97d6237c12a974abc') in 0.0041451 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a777b6942b725a848f6c7d25c56497af DependenciesID=ee8361d29fc2ae9a405e278a930081c0 StaticDependenciesID=5bd70ca07011db03c32231a57fcb055e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Firebase/Editor
+  importAddress: Guid(20062d5de28352446b2f84445a9ac407) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Editor using Guid(20062d5de28352446b2f84445a9ac407) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6856094efbcc3defeb014d91dfba7e7d') in 0.0035792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86f1a4becfc64f4e11e34dd71cbb1e39 DependenciesID=8c2b313be0f4e75092872588b0a74e6a StaticDependenciesID=3bb1c813e0e1881dbdefbbce2ab4dec2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/13.10.0/firebase-firestore-unity-13.10.0.pom
+  importAddress: Guid(1261c436c48d42dba52574bbc2ca3c46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/13.10.0/firebase-firestore-unity-13.10.0.pom using Guid(1261c436c48d42dba52574bbc2ca3c46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bf8ac5b2da0f2b711d230fb874dc8dcd') in 0.0043932 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=529762ccac3acd36ae0da92f9ba88e2c DependenciesID=4a53aeca28300348d1d8fffa99b625b0 StaticDependenciesID=081197b819ba2075ada424ff0cd15e23 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-auth-unity/13.10.0/firebase-auth-unity-13.10.0.pom
+  importAddress: Guid(d08d710e301d4528b80d097a2cca9048) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-auth-unity/13.10.0/firebase-auth-unity-13.10.0.pom using Guid(d08d710e301d4528b80d097a2cca9048) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a4b88442f1a36dc93d303f2affa8baa9') in 0.0041803 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=758cb2310ed7ded7d52640c8dad923d2 DependenciesID=e93cec3238c8d8333c9d02d608de0156 StaticDependenciesID=507226d8e206204f4cb96ca436568376 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Editor Default Resources/Firebase/firebase_lockup_dark.png
+  importAddress: Guid(b93330fc8ea08407dbc514b5101afa14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/firebase_lockup_dark.png using Guid(b93330fc8ea08407dbc514b5101afa14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b9edbd8e8267b34587e5ff60a813ea3') in 0.0073906 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59b64d7ffc48b7d4ff680b9e2b9888be DependenciesID=02923086840cd407559f78ce323552b6 StaticDependenciesID=0b4a190b014242ffb8836fd4ad88eef2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase
+  importAddress: Guid(a9520eec2a64ffc44ad1f1de1d767c7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase using Guid(a9520eec2a64ffc44ad1f1de1d767c7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '27a75f5d0abbdb872e471787c1984bf7') in 0.0040699 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d577e2f03be4dc7511cba28b01a1f310 DependenciesID=c511e3cf25fe14313093a9b5bf2cc540 StaticDependenciesID=1ab72ec235cbecb7915d7b3d7255b37f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Firebase/Plugins/Firebase.TaskExtension.dll
+  importAddress: Guid(f5d4069c578548ba9f199b46d61bf06d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/Firebase.TaskExtension.dll using Guid(f5d4069c578548ba9f199b46d61bf06d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9aa271fb04f8cd4028e78ea767c10662') in 0.0305691 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d201df72ccd35f1a2465d234c46f1de9 DependenciesID=f89d4e640d3cfff2796cff0a28712f95 StaticDependenciesID=c93e4218c29f47cdcf36b8753f2af02a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Firebase/Editor/network_request.py
+  importAddress: Guid(e6e32fecbfd44fab946fa160e4861924) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Editor/network_request.py using Guid(e6e32fecbfd44fab946fa160e4861924) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '86630d06420fcfbde3347fa19c0d8909') in 0.0043796 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fea967d6fcac178d009f4e86795f44c2 DependenciesID=e2b4722866dc3073d43cf66f4ea926e3 StaticDependenciesID=01b12b9dedc5aa5db407f79eb65b8a9f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_config.png
+  importAddress: Guid(415eaec414af14d11955222a282aca08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_config.png using Guid(415eaec414af14d11955222a282aca08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3394b51b4c20e272e2feb6616f620758') in 0.0091489 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d970109f707a72b3f366125024d66041 DependenciesID=72046b871a12ab9f99960981f81a6fe3 StaticDependenciesID=d450b1073f348c78d10d52275fce1698 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Firebase/Plugins/x86_64/FirebaseCppAuth.dll
+  importAddress: Guid(05faff41310d42b1b623c09a22aa53ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/x86_64/FirebaseCppAuth.dll using Guid(05faff41310d42b1b623c09a22aa53ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e4b1dfe10927aef5db53fcf102373b1') in 0.0209048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac4c4478f1dae236ca08173baad56818 DependenciesID=a938b914df39de3e8942a61e16ae153f StaticDependenciesID=1ea77fa70d60881e44ce5b6335f06ef6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Plugins/tvOS
+  importAddress: Guid(1eb6599956a68774b950cb95a09ac5c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/tvOS using Guid(1eb6599956a68774b950cb95a09ac5c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cab81054b1341f12b6d5a5162fb69ef9') in 0.0046272 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f27824277be2bd7ffcd0b6cf11bb1c1 DependenciesID=5ff67f2954d9e23058e4b83598b72382 StaticDependenciesID=0f2b9632291a6e109fea4f10f85c4096 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_functions.png
+  importAddress: Guid(953367231f9e3e22e70e5d1c91a40fe5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_functions.png using Guid(953367231f9e3e22e70e5d1c91a40fe5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '43ac7a1ecd0ef7c2c3672201932cdc7b') in 0.0080978 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c911eaa3dd3c16f1a9d1e56738a734d6 DependenciesID=abc64b61faf20ab2318dacacde1e0fc3 StaticDependenciesID=59045f2fe9042a2d288a5f4f9c9fa002 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/maven-metadata.xml
+  importAddress: Guid(a4c493633d9146f99c8f31b579c15a09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-firestore-unity/maven-metadata.xml using Guid(a4c493633d9146f99c8f31b579c15a09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '99b051329c66a0cc2ef68f8289cd9b2a') in 0.0054229 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=657f1980f08053dde33523a6eb9d7c47 DependenciesID=7f787ec127fa4d1dae88f5a45ef584e1 StaticDependenciesID=8bcce5d43312b3b7ec33ddb685c780ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Plugins/iOS
+  importAddress: Guid(f40cb26362533564fafcdc111a554dd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/iOS using Guid(f40cb26362533564fafcdc111a554dd0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '74265ff6fe373f7bb5fde3300791b166') in 0.0054074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b34d8cd88ec76ea5e2d1a01ac016437 DependenciesID=51da15297b859f2312997f98f54c5701 StaticDependenciesID=a082c6719efbdaa153f429627cc56a3b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/iOS/Firebase
+  importAddress: Guid(3191c18dfa016234eae9133e7cb631f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/iOS/Firebase using Guid(3191c18dfa016234eae9133e7cb631f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4dce5c8e9e8c86ef7c6a7ff7d90991f2') in 0.0037525 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a87edbaf4648f2eac0636ad39f6dd3e DependenciesID=09140ea34c59ab99b8bf6c7de6288622 StaticDependenciesID=36a38de428009b994fa7179adb2b37e7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Firebase/Plugins/iOS/Firebase.App.dll
+  importAddress: Guid(5f3feda1a91343759b7eb58a29b492b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/iOS/Firebase.App.dll using Guid(5f3feda1a91343759b7eb58a29b492b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c32a02d227c06cd4017cf052021d5dc3') in 0.0045471 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0de0e8c343583c6e2868d0ce85eb35de DependenciesID=f23850e11ddae61287023b483d75301e StaticDependenciesID=9e3eb0542df261b5fcf6190aef70be46 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Firebase/m2repository/com/google/firebase/firebase-auth-unity/maven-metadata.xml
+  importAddress: Guid(397f194fd08a4159906375d8838517fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/m2repository/com/google/firebase/firebase-auth-unity/maven-metadata.xml using Guid(397f194fd08a4159906375d8838517fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd5cdacbdacb98ed044d35abee2b15e1') in 0.0046857 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4315a9516b02df5f1f57e3812eeb6f0 DependenciesID=0f76d59960804686684d66e22b911708 StaticDependenciesID=3a992fa160c86bfa6c22a48b42d099b2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Firebase/Plugins/x86_64/FirebaseCppFirestore.so
+  importAddress: Guid(32cf7cf5c81a4437b9335b413b98d5e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/x86_64/FirebaseCppFirestore.so using Guid(32cf7cf5c81a4437b9335b413b98d5e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '542d462e8b6e8decb32466f359f4748f') in 0.005384 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c033efa2a57c301abccfd5c0d56a825 DependenciesID=524dab6388859bc5750117b63762807d StaticDependenciesID=0d77eab8c15f414e5bf0745942a26cdb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Firebase/Plugins/iOS/Firebase.Auth.pdb
+  importAddress: Guid(1e2d4187fd0d4ec4921481b6dda0826c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/iOS/Firebase.Auth.pdb using Guid(1e2d4187fd0d4ec4921481b6dda0826c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '46642655fd2464a0796251220f68a177') in 0.0049046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=876e7b5d6ef2eb5d68abce948d7c8c07 DependenciesID=67c2d6a4b77a938968e97d2f892053cd StaticDependenciesID=7784e99eb2f6cfa3eec5ddb8921d94e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/tvOS/Firebase/libFirebaseCppApp.a
+  importAddress: Guid(46cff64d2cc446bb8fb0137f39fbbf57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/tvOS/Firebase/libFirebaseCppApp.a using Guid(46cff64d2cc446bb8fb0137f39fbbf57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2ccb659ad508ee9adaffcc9652cd7c21') in 0.0047925 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22bae4b95956ad75cc0a58bbe4d943fc DependenciesID=543719f12878048f8d83b0d6a3d1b121 StaticDependenciesID=a7307bac79958bd5c48e3267d1d3db61 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_auth.png
+  importAddress: Guid(394b3ec4d60c24476a12e4ba696d9e5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_auth.png using Guid(394b3ec4d60c24476a12e4ba696d9e5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5863891b12e1ef3a26ee2810a653368e') in 0.0097319 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12140deba60586d1be5b076d94ae7507 DependenciesID=0d32f41d9694508467e8e442d41060c9 StaticDependenciesID=d9e464c57a2aba541f5dc05577efdfa2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Firebase
+  importAddress: Guid(28f2ab14a993e4845985801c4dd7b15e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase using Guid(28f2ab14a993e4845985801c4dd7b15e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '53bc3af510e619d57c752868eac8ced0') in 0.0044141 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9d3766e67c27d36424406ee40dc9855 DependenciesID=a1c226b8e37a5b8c59fa700ce4ce9a90 StaticDependenciesID=4248407ec44e01f97b9b1e72d12c2d59 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Firebase/Plugins/x86_64/FirebaseCppFirestore.bundle
+  importAddress: Guid(3f2b339824fb4525a1e6e0ecad5fd5b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/Plugins/x86_64/FirebaseCppFirestore.bundle using Guid(3f2b339824fb4525a1e6e0ecad5fd5b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2870cb476d301ab7f91287b062443340') in 0.0048138 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d4b3bb0332bee1c78af11f5db298b19 DependenciesID=2561e8846e1ae6bdfb75c11f33bec5fb StaticDependenciesID=187bc96095af89e37468acc96c444590 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Firebase/FirebaseApp
+  importAddress: Guid(61a59cffd63897740bd5e8c8a8c51e1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Firebase/FirebaseApp using Guid(61a59cffd63897740bd5e8c8a8c51e1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bcdd93537bb3f9b02bddb04c942f7ff') in 0.0041428 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a425a5e7e234e8241eced116659139a8 DependenciesID=fe3838797637e04b3af7de9de5b6704d StaticDependenciesID=9f9cc75342594a5b9595fbc2dd30be87 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Editor Default Resources/Firebase/fb_cloud_messaging.png
+  importAddress: Guid(837e8e1f35e334e81931d0857680cebf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor Default Resources/Firebase/fb_cloud_messaging.png using Guid(837e8e1f35e334e81931d0857680cebf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe56bf1702eca970540b9203a96e3f04') in 0.0084035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e37b717de5ecfb1f138f6c6c2bf6a292 DependenciesID=cd6aeaa49c4605970b17be407113a9cc StaticDependenciesID=f8f544b77d1dda913c152d125f07c762 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Plugins
+  importAddress: Guid(6df977b47e9f6ad4782df46301beffda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins using Guid(6df977b47e9f6ad4782df46301beffda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '15f24742352232fda8f30932b8c5333d') in 0.0046827 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a6869fafc055c437bac65ef25ee8d99 DependenciesID=9724da000a9610686365a84ad94629c8 StaticDependenciesID=2a5ef28291d1982100df9a2a93aa185d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

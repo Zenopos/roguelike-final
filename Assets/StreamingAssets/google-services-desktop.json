@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "268479791104",
+    "project_id": "roguelikev1",
+    "storage_bucket": "roguelikev1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268479791104:android:3a017fe51e77acabfcd8e5",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.Myproject7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdBNBGbMGR_ZbiCqZK2ZIbs-LqNOnXEoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

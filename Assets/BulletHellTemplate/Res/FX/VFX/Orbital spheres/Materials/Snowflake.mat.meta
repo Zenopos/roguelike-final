@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ee01ac107768abd40ba2ce793dea4194
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/Orbital spheres/Materials/Snowflake.mat
+  uploadId: 816960

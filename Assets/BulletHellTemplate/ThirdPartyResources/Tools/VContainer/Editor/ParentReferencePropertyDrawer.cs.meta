@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 51521f95bbd442b08bc2b53efcdeff29
+timeCreated: 1594556689
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/Editor/ParentReferencePropertyDrawer.cs
+  uploadId: 816960

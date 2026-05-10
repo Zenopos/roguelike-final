@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: ad81406874f473749933fbc07466cf66
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FSM/AnimationEvent.cs
+  uploadId: 816960

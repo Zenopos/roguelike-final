@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: eb669d8c11bbea842b7a86ff97346717
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerInvincibleEvent.cs
+  uploadId: 816960

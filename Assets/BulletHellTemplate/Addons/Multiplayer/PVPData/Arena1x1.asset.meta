@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d9b2a79df5b5ee4890b8272b215245b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Multiplayer/PVPData/Arena1x1.asset
+  uploadId: 816960

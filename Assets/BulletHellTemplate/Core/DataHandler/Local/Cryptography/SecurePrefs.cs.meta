@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 97d1af11baba91343a8904b75e9fb06a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Local/Cryptography/SecurePrefs.cs
+  uploadId: 816960

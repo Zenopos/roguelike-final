@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 42ac5bba46d217b4da9f1d986f9efa27
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/HitFolder2/Shadergraph/Dissolve/DissolveAlpha.shadergraph
+  uploadId: 816960

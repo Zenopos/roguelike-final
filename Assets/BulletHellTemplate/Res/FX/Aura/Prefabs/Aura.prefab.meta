@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ca9c23e8769d4e9499afe08f61700cb2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/Aura/Prefabs/Aura.prefab
+  uploadId: 816960

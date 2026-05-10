@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bff0923af8f2cd94ab5bfd0c5ff4c52d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FriendList/FriendEntry.cs
+  uploadId: 816960

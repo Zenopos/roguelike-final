@@ -1,0 +1,3 @@
+repository "My project (7)/roguelike4real@2475964330836@cloud"
+  path "/"
+    smartbranch "/main"

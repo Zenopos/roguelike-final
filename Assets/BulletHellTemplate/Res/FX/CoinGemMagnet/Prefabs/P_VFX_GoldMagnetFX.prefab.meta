@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1a108b0a4c2c71a42b472c5452ebbaf7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/CoinGemMagnet/Prefabs/P_VFX_GoldMagnetFX.prefab
+  uploadId: 816960

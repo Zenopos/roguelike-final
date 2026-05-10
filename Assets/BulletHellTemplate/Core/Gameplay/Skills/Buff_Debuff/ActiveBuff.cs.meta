@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: ae9c60b47f520524d83d1625d9992920
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Skills/Buff_Debuff/ActiveBuff.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f2340c1b02d27154e84c8a73c85ed440
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Inventory/Resources/Armors/ArmorUncommon.asset
+  uploadId: 816960

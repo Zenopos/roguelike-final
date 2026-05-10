@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 68aac15450ed45c78a7b616ff202c96d
+timeCreated: 1653295312
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Runtime/MsgPack/Serialization/JsonTextWriter.cs
+  uploadId: 816960

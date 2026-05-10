@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82d0b9c3eeae4a14da0ad133d159b6ad
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Scenes/MapArena1/LightingaArena1.lighting
+  uploadId: 816960

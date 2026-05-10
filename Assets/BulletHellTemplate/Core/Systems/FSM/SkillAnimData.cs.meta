@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d8c69cf6be93b504f935a56a8add2fd0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FSM/SkillAnimData.cs
+  uploadId: 816960

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 251975fd942c1de438d4225117f8a79f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/DataExport/InventoryItemExporter.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3680363d76ca5c444862e0353570d2f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Effects/SimpleTrail/Materials/M_Trail.mat
+  uploadId: 816960

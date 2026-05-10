@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 230cd38c954b63e41b8552f5de41815c
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/CharacterEntity.prefab
+  uploadId: 816960

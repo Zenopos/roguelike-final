@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b2abaa6222beefc4d9dd94efc31e686e
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/BoxEntity/BoxEntity.prefab
+  uploadId: 816960

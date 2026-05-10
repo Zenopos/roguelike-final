@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b05770970196ae14793efd926398c0ee
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Vic/ArcherDash.asset
+  uploadId: 816960

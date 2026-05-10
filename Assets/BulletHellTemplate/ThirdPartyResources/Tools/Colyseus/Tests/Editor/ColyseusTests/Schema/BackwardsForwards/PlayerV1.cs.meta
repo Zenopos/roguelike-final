@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1e608157ebaa98c4d8fe1d0ed75f23b0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Tests/Editor/ColyseusTests/Schema/BackwardsForwards/PlayerV1.cs
+  uploadId: 816960

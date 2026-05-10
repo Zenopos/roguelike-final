@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2693785108869054798f3a3b60918ec2
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FSM/CharacterAnimationFSM.cs
+  uploadId: 816960

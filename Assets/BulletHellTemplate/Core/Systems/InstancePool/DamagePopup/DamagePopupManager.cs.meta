@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a2a797f039bc86643b986b78370e86aa
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/InstancePool/DamagePopup/DamagePopupManager.cs
+  uploadId: 816960

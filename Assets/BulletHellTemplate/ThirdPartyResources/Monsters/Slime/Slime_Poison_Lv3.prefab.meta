@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8f80672e0c269254c8449d2d27985bf6
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Monsters/Slime/Slime_Poison_Lv3.prefab
+  uploadId: 816960

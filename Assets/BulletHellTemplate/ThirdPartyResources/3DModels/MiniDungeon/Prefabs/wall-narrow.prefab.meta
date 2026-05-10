@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 54710b1e65fe67a43acb640653db6f2b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Prefabs/wall-narrow.prefab
+  uploadId: 816960

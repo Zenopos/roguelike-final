@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 03fa433b83213b940b13ebeb12b7c399
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FSM/DirectionalAnimSet.cs
+  uploadId: 816960

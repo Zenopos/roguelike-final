@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 435a2b7b1a1e50049a9ee00d958936e3
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Shaders/UnityURPToonLitShaderExample-master/SimpleURPToonLitOutlineExample.shader
+  uploadId: 816960

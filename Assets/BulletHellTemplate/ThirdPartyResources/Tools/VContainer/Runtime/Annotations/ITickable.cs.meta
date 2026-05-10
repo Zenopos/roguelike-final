@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: e6460471a1864836afaf0617f182a721
+timeCreated: 1612009837
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/Runtime/Annotations/ITickable.cs
+  uploadId: 816960

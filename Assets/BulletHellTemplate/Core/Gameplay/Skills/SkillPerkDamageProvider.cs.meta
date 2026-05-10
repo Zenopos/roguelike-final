@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b4a61c544ee860d4990c1b39a05016f2
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Skills/SkillPerkDamageProvider.cs
+  uploadId: 816960

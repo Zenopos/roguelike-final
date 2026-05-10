@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e925f2ee18b55be43ad0150a788fb16c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/ShurikenSkill/ShurikenPrefab.prefab
+  uploadId: 816960

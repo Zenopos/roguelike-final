@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 13707661e64d0054097c93f34beb738b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterSkill/MonsterTrapEntity.cs
+  uploadId: 816960

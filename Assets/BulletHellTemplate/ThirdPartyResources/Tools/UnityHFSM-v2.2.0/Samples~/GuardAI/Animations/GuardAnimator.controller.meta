@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7292e45449a1da74b95dc2784f7e83c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/Samples~/GuardAI/Animations/GuardAnimator.controller
+  uploadId: 816960

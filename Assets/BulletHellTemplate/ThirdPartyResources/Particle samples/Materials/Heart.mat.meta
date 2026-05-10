@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 568cf9212ba41ca4781ab0e8ff5670cf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Particle samples/Materials/Heart.mat
+  uploadId: 816960

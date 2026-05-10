@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6dca33373b44cbb4b8afb13c5023fb31
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonGunner/WaterBullet.prefab
+  uploadId: 816960

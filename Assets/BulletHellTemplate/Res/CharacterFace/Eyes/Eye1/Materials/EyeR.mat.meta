@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5a73f73acc40f8040950f5b578d8e8d0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/CharacterFace/Eyes/Eye1/Materials/EyeR.mat
+  uploadId: 816960

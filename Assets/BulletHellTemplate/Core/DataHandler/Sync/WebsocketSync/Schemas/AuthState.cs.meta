@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a7d1d027f21087047a0b321e064a115a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/WebsocketSync/Schemas/AuthState.cs
+  uploadId: 816960

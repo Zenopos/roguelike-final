@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 58f9cf55431b3494bac14c774c4e3624
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Mage/MageOrb.prefab
+  uploadId: 816960

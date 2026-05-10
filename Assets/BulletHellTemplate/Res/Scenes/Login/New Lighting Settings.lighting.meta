@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2c45a96d94a1edb47a99e2b3b11e7142
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Scenes/Login/New Lighting Settings.lighting
+  uploadId: 816960

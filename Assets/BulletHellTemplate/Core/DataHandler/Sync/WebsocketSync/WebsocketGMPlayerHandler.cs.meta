@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 138ca09ce6ab91e40a49cea71b80478e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/WebsocketSync/WebsocketGMPlayerHandler.cs
+  uploadId: 816960

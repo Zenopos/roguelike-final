@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3313e04a46c8d834597680642e2f0d79
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonGunner/Skeleton_Gunner.prefab
+  uploadId: 816960

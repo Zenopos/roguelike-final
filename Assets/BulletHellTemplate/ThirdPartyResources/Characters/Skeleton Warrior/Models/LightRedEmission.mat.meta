@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c14d762eb8da8964e8e9662894aed15e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Skeleton Warrior/Models/LightRedEmission.mat
+  uploadId: 816960

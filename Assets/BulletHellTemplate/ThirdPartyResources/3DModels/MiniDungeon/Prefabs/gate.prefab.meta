@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e66c1b170909424448ed9089df9a6a7f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Prefabs/gate.prefab
+  uploadId: 816960

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4e9bf08a9cdb062438153fabbc59aa81
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UIElements/GMPanel/GMItemEntry.prefab
+  uploadId: 816960

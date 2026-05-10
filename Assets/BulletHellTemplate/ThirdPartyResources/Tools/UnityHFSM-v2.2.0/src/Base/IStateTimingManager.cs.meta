@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 737773c512604d96877b3552c8c3c52a
+timeCreated: 1742661866
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/src/Base/IStateTimingManager.cs
+  uploadId: 816960

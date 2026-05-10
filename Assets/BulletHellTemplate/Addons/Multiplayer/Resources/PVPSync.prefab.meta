@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9c3e15660659d5d4b9721e17d12e4471
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Multiplayer/Resources/PVPSync.prefab
+  uploadId: 816960

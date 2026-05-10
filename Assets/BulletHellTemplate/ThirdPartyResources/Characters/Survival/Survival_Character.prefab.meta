@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 747f83cea363efa46b4adce79834ed63
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Survival/Survival_Character.prefab
+  uploadId: 816960

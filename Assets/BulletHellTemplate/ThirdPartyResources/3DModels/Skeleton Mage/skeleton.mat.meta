@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5fe7c4128db435e4e9bdea642d369eed
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/Skeleton Mage/skeleton.mat
+  uploadId: 816960

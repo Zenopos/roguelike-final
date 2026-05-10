@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a0f1cd4b3e7a52941baee1f5288863dd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/FirebaseSync/FirebasePresenceHandler.cs
+  uploadId: 816960

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 40efc2d5d08733d46a5d97f2a04a635f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/GameplayEvents/GameTimerTickEvent.cs
+  uploadId: 816960

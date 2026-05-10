@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: b48cfd0cc76d4563871e82c7d7a65db3
+timeCreated: 1653295312
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Runtime/MsgPack/Serialization/MessagePack/LittleEndianBitConverter.cs
+  uploadId: 816960

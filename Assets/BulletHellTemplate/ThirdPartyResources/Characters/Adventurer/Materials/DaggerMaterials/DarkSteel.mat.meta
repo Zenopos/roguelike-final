@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 624c56e21779ed84c8e80a88b4de96f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Adventurer/Materials/DaggerMaterials/DarkSteel.mat
+  uploadId: 816960

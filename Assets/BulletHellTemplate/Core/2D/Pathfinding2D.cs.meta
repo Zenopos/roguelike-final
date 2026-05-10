@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5d8597b42154b7246bb57a340f55c1dd
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/2D/Pathfinding2D.cs
+  uploadId: 816960

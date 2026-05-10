@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 81cbeb15a98104ba0883bf60f5cd26be
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Tests/Colyseus.Editor.Tests.asmdef
+  uploadId: 816960

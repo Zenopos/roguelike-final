@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 900ea8e2b234f13469309d706f78c3ce
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Scenes/PVPArenaBR.unity
+  uploadId: 816960

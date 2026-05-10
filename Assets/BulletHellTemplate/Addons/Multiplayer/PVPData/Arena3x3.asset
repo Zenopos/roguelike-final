@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61cc7edfc727a9f42ba0ef792fee732a, type: 3}
+  m_Name: Arena3x3
+  m_EditorClassIdentifier: 
+  battleName: Arena 3x3
+  iconPreview: {fileID: 21300000, guid: be3fd89f9d573492c9d4c61fa1dbc395, type: 3}
+  sceneName: PVPArena2
+  modeType: 1
+  playerDamageTakenMultiplier: 0.4
+  canAddBots: 1
+  maxBots: 6
+  delayToAddBots: 10
+  delayBetweenBotAdd: 1
+  modeKeyOverride: arena3x
+  teamSize: 3
+  killLimit: 10
+  reviveDelay: 3

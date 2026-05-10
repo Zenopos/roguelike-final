@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: af77924f2d48af14093cdc7f36ce7b5b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Local/PlayerSave.Progress.cs
+  uploadId: 816960

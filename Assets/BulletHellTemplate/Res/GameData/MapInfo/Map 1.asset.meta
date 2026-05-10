@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b00671e521b8bc8458f8a3f7bab30ba7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/GameData/MapInfo/Map 1.asset
+  uploadId: 816960

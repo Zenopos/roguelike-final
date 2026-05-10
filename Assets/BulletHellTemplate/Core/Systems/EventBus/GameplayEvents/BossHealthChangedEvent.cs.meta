@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 01a09d449539ee24290dd8f8952b7af5
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/GameplayEvents/BossHealthChangedEvent.cs
+  uploadId: 816960

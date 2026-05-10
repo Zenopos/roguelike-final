@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 6522a3a074711d649a5695bf3656da9d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/GameplayEvents/GoldChangedEvent.cs
+  uploadId: 816960

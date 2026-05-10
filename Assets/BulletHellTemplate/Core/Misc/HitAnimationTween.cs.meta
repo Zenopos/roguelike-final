@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 194a72365411004429b5bdeb5cf0eb8e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Misc/HitAnimationTween.cs
+  uploadId: 816960

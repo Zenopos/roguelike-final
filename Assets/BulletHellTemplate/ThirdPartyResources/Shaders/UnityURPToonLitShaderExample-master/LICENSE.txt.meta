@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3d6fa8342a07ad5419dc25217703891c
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Shaders/UnityURPToonLitShaderExample-master/LICENSE.txt
+  uploadId: 816960

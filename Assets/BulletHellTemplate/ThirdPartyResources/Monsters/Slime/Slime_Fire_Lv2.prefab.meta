@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b69bf9bc5ed0bc2459d0eeca0e261890
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Monsters/Slime/Slime_Fire_Lv2.prefab
+  uploadId: 816960

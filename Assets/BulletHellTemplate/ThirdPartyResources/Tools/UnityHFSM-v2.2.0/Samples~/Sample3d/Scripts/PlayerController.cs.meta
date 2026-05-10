@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 75c1283e75af203489a1f62d344a6a2d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/Samples~/Sample3d/Scripts/PlayerController.cs
+  uploadId: 816960

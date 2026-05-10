@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8333d50130027574ca8b4e0268fdd047
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Particle samples/Prefabs/Electricity.prefab
+  uploadId: 816960

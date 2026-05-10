@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 0addf645ef3c4691821230c3f2a3e8e8
+timeCreated: 1742813909
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/src/Inspection/StateMachinePath.cs
+  uploadId: 816960

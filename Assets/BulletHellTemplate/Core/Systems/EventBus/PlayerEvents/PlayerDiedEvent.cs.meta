@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c63ec6ff9ee181d4582c4510ee02525c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerDiedEvent.cs
+  uploadId: 816960

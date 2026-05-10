@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a3be573f4c5243747aed2634254f83a0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/InstancePool/SoundEffectsPool/SoundEffectsPool.cs
+  uploadId: 816960

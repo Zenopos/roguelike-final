@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: e6d5923b4a01463885f062f2f8afa1ad
+timeCreated: 1653295312
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/Colyseus/Runtime/MsgPack/Serialization/MessagePack/Endianness.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 845f5e6630e7fb1479f2f04d2732f87b
+timeCreated: 1432644923
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/Aura/Materials/Glow_Mat.mat
+  uploadId: 816960

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 70ab3a859fd27594ba2cdec32640f045
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UIElements/DamagePopup/DamagePopupManager.prefab
+  uploadId: 816960

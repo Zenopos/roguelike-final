@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 36b25947694609b459e9e68ed5b5a13b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/License.txt
+  uploadId: 816960

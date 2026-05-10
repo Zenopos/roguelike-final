@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e7bc31f813d346d449e00c6c55b5b1bc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/AnimController/Run_Dummy/Run_S.anim
+  uploadId: 816960

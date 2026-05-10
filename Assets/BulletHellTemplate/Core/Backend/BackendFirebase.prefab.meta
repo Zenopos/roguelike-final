@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c82cbca123cf02d449b540f5506127bb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Backend/BackendFirebase.prefab
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 33ce462216883cc439a3d855d872b660
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/GameData/BattlePassItems/PassItem 6.asset
+  uploadId: 816960

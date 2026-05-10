@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 11982ea1893581a44a16ef2891fd16c6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Skills/IDamageProvider.cs
+  uploadId: 816960

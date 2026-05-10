@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef86c8b9caf8dbb42b45d12bea91639e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonGunner/Models/Materials/Mat.5.mat
+  uploadId: 816960

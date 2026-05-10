@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2a9b3951a7e8c9d4fb595131c8d92818
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerKnockbackReceivedEvent.cs
+  uploadId: 816960

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0560929280da1504daf2bb479fd185c8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Prefabs/chest.prefab
+  uploadId: 816960

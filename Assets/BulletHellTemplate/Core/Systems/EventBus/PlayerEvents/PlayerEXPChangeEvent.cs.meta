@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 4b693233d5713f049b317161c2c5671b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerEXPChangeEvent.cs
+  uploadId: 816960

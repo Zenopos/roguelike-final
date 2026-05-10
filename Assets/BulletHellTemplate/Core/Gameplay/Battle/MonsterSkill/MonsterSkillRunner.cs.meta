@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: efb730429bd9a1e44ac6596424bc68f1
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterSkill/MonsterSkillRunner.cs
+  uploadId: 816960

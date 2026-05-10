@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6ed1dcb91893a374789973389359cc5f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/GameData/FrameData/Frame 2.asset
+  uploadId: 816960

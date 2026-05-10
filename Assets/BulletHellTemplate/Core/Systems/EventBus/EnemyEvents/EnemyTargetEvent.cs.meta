@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bb494bfa4fa57464a96806d86f272dc6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/EnemyEvents/EnemyTargetEvent.cs
+  uploadId: 816960

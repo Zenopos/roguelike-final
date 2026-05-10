@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 35d874a0d6ff7cb4d95418778012cd24
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/AnimController/Idle_Dummy/Idle_SW.anim
+  uploadId: 816960

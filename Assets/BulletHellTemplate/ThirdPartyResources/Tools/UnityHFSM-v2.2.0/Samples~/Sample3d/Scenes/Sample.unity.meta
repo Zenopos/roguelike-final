@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 351544494c73a324496d617d11c4b608
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/Samples~/Sample3d/Scenes/Sample.unity
+  uploadId: 816960

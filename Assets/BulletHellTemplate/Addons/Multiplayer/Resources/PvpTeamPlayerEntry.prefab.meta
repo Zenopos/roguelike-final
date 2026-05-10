@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f3c213681165db844ac7a7bb8c2d3edb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Multiplayer/Resources/PvpTeamPlayerEntry.prefab
+  uploadId: 816960

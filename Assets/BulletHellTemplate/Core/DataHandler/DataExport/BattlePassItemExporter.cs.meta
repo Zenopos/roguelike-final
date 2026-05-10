@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: af7095918954b0a44a4cac44cc9cbb5a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/DataExport/BattlePassItemExporter.cs
+  uploadId: 816960

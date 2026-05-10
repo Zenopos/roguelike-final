@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b75482009b9f8ee4cab53300343a1998
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Particle samples/Materials/Spark.mat
+  uploadId: 816960

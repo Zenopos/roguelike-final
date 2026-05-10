@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6e3ede4f4858d1f4c8002b47bc3c037e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/UIElements/QuestEntry.cs
+  uploadId: 816960

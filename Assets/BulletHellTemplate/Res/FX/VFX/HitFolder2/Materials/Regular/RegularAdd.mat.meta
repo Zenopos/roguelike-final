@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 76c35ef8099ed3343813c2aecd76a589
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/HitFolder2/Materials/Regular/RegularAdd.mat
+  uploadId: 816960

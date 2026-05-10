@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0409bde8cae056d44b24e7d9f55b5634
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Prefabs/wall-half.prefab
+  uploadId: 816960

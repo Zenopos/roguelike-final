@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 7c5266ae85450014e82fef0d2d670652
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/AnimationEvents/AnimationOnActionEndEvent.cs
+  uploadId: 816960

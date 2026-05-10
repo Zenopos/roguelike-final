@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 47cfd7fd665abf945896557a53a7378b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/DataExport/DailyRewardExporter.cs
+  uploadId: 816960

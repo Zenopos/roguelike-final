@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9c217723d9f76ff4fa37abb124eb10c7
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/FSM/AnimClipData.cs
+  uploadId: 816960

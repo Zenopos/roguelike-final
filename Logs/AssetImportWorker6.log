@@ -1,0 +1,579 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.5f1 (cc83ebd631f8) revision 13403115'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32694 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy" at "2026-05-09T22:32:17.002025Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-05-09T22:32:17Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.5f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+C:/Users/avjoy/Unity chat/My project (7)
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+61403
+-licensingIpc
+LicenseClient-avjoy
+-force-d3d12
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/avjoy/Unity chat/My project (7)
+C:/Users/avjoy/Unity chat/My project (7)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [23604]  Target information:
+
+Player connection [23604]  * "[IP] 192.168.1.184 [Port] 0 [Flags] 2 [Guid] 444200494 [EditorId] 444200494 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IKRKR4Q) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23604] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23604] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 19.14 ms, found 7 plugins.
+Initialize engine version: 6000.4.5f1 (cc83ebd631f8)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/avjoy/Unity chat/My project (7)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1080 Ti (ID=0x1b06)
+    Vendor:          NVIDIA
+    VRAM:            11107 MB
+    App VRAM Budget: 10339 MB
+    Driver:          32.0.15.8228
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56640
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-avjoy"
+[Licensing::IpcConnector] LicenseClient-avjoy channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy-6000.4.5" at "2026-05-09T22:32:18.1171098Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22688, path: "C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              31fcde8460f64f2c8bfebafeb19c9532
+  Correlation Id:          19cbb230400ace324500176a74a2de20
+  External correlation Id: 7071720921627751529
+  Machine Id:              s70GH0EdDp5iQfszxcqQmISU8Lo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-avjoy-6000.4.5" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-avjoy-6000.4.5-notifications" at "2026-05-09T22:32:18.1253432Z"
+[Licensing::Module] Licensing Background thread has ended after 1.12s
+[Licensing::Module] Licensing is initialized (took 0.04s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475964330828-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.5f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.046821 seconds.
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.488 seconds
+Domain Reload Profiling: 1056ms
+	BeginReloadAssembly (146ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (128ms)
+	LoadAllAssembliesAndSetupDomain (232ms)
+		LoadAssemblies (140ms)
+		AnalyzeDomain (220ms)
+			TypeCache.Refresh (219ms)
+				TypeCache.ScanAssembly (204ms)
+	FinalizeReload (488ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (68ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (115ms)
+			ProcessInitializeOnLoadMethodAttributes (103ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.EditorTests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.Tests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Toonshader.EditorTests.dll at Library/ScriptAssemblies/Unity.Toonshader.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Apple.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Apple.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.AppleMacos.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.AppleMacos.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Security.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Security.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.WinRT.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.WinRT.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Symbol file LoadedFromMemory is not a mono symbol file
+'Assets/BulletHellTemplate/ThirdPartyResources/Tools/UIEffect-5.9.6/Packages/src/Runtime/Timeline/Base/UIEffectTimelineUtils.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/BulletHellTemplate/ThirdPartyResources/Tools/UIEffect-5.9.6/Packages/src/Runtime/Timeline/Base/UIEffectTimelineUtils.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 8.47 ms, found 7 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 9.75 ms, found 7 plugins.
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.903 seconds
+Domain Reload Profiling: 3566ms
+	BeginReloadAssembly (209ms)
+		DisableScriptedObjects (6ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (118ms)
+	LoadAllAssembliesAndSetupDomain (1274ms)
+		LoadAssemblies (832ms)
+		AnalyzeDomain (546ms)
+			TypeCache.Refresh (393ms)
+				TypeCache.ScanAssembly (365ms)
+			BuildScriptInfoCaches (131ms)
+			ResolveRequiredComponents (19ms)
+	FinalizeReload (1904ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (367ms)
+			ProcessInitializeOnLoadAttributes (769ms)
+			ProcessInitializeOnLoadMethodAttributes (407ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 8.07 ms, found 7 plugins.
+Unloading 30 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9057 unused Assets / (7.9 MB). Loaded Objects now: 9870.
+Memory consumption went from 180.2 MB to 172.2 MB.
+Total: 21.625100 ms (FindLiveObjects: 1.802900 ms CreateObjectMapping: 1.852900 ms MarkObjects: 13.042400 ms  DeleteObjects: 4.922100 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 9173.096938 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Survival/Poison/Bubbles1.mat
+  importAddress: Guid(317621fded60870409fc806071e51327) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/Characters/Survival/Poison/Bubbles1.mat using Guid(317621fded60870409fc806071e51327) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '01e5aec3410fccbb61ab8fd34f4bfd50') in 0.5945179 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4cbb7d5cb748753aabf369ea76f85cea DependenciesID=0221ae6d04b95d57661fc00866e5044c StaticDependenciesID=c380e7166c280c5abd24af72d693deaf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_full.fbx
+  importAddress: Guid(35227db435d12864da72f7540b04e580) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_full.fbx using Guid(35227db435d12864da72f7540b04e580) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_full.fbx)
+ -> (Import Result ID: '7a63f4e4b13843b701326cd78ef819e5') in 0.0671253 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed283f7a7bddf030da042168ffc92a24 DependenciesID=0680362e3461fe58cd3463d088f50ec8 StaticDependenciesID=8eeb44ddf82755c343f502b0da9d5f8a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/BulletHellTemplate/Res/Effects/DaggerEffect/Mesh/Cone.fbx
+  importAddress: Guid(65a8adbba1eefef46a583dd4ca700eb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/Res/Effects/DaggerEffect/Mesh/Cone.fbx using Guid(65a8adbba1eefef46a583dd4ca700eb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/Res/Effects/DaggerEffect/Mesh/Cone.fbx)
+ -> (Import Result ID: 'bba39969aafd32d19d640b0bc43faa39') in 0.0214618 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fa0451d2d2cf9df3dd8d9c1710537ef DependenciesID=fe016b7e4c794891007ab948ec377750 StaticDependenciesID=dc8b95945381426aef56537cc07dbb8e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Materials/colormap.mat
+  importAddress: Guid(7ae4bf6052d47f1439cce1269b56a917) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Materials/colormap.mat using Guid(7ae4bf6052d47f1439cce1269b56a917) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1c5a8fe9d2197e974d30fc91658e7c0b') in 0.0222803 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f9b84b1a74508148c1a21095c6f3454 DependenciesID=bc2b082e85a252e1948c16f9aa9afc05 StaticDependenciesID=1d56a2d7c8f96d30c65950c1214e4603 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Materials/barbarian_texture.mat
+  importAddress: Guid(6e65d2029574b9d478a517183de241f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Materials/barbarian_texture.mat using Guid(6e65d2029574b9d478a517183de241f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8ba840decdcfacaafc3647ac0da148ad') in 0.0149859 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca0b022c0669c7e855e55692b55ef9b9 DependenciesID=18bd5d0da025aff103ce14bf2d067adb StaticDependenciesID=f3b68e32c953a9558a50d944cb75d037 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Adventurer/Materials/Eye.mat
+  importAddress: Guid(b793b5088944c0342bea41ad242e8d96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/Characters/Adventurer/Materials/Eye.mat using Guid(b793b5088944c0342bea41ad242e8d96) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b209bdf0c4146f99c129dba0e1ac816f') in 0.0124362 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=154296a6817d0316ba71cdc17d4978ac DependenciesID=f53b10efa54e429c529afd3687179f12 StaticDependenciesID=2bbc72a0303f8aa68c383f658e70e91e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/BulletHellTemplate/Res/CharacterFace/Eyes/Eye1/Materials/ClosedR.mat
+  importAddress: Guid(0a8fea190fea06a46869270fcdf8cbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/Res/CharacterFace/Eyes/Eye1/Materials/ClosedR.mat using Guid(0a8fea190fea06a46869270fcdf8cbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'da42ea9602127b318048a2f702661aee') in 0.0203048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd16842e32d1dddee2bcd0a97842259f DependenciesID=e4b00d71e2e2857af5102f029a8e7ca6 StaticDependenciesID=ed18db6cf7fead18923613ee01887182 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Models/column.fbx
+  importAddress: Guid(5a69e824b74238e42b5e5fc6c83f7e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Models/column.fbx using Guid(5a69e824b74238e42b5e5fc6c83f7e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7392b6e8fcefad4be3fdce77835881be') in 0.0199247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b09aa46863c0aa8f5d9cb5344f93565 DependenciesID=c961dd38ec60734156ac4401b3cf1436 StaticDependenciesID=b0003927219c7d080983cff1e8b908f2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Adventurer/Materials/DaggerMaterials/DarkWood.mat
+  importAddress: Guid(949ca669bbe3e1046892e9033ee74b64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/Characters/Adventurer/Materials/DaggerMaterials/DarkWood.mat using Guid(949ca669bbe3e1046892e9033ee74b64) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd036a516c3fa0d1f152736ec1c32b540') in 0.0141879 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=846e338fac863cc38e7ee9aa3b3c0d00 DependenciesID=52b25d1001f7c81e35b906d34f285d79 StaticDependenciesID=9c9baf327839345bdac9183863826b18 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset
+  importAddress: Guid(dc36b3fdc14f47ebb36fd484a67e268a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset using Guid(dc36b3fdc14f47ebb36fd484a67e268a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5e2d17168352d6de33140a0432306d0e') in 0.0668981 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e60a2a97743b0e93479fc2c9aa77e7f5 DependenciesID=e2ccf7ff405514c8175712158380d51e StaticDependenciesID=e3ab488ce5309b55b43413f3d583c0b5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Materials/colormap.mat
+  importAddress: Guid(f96dcb4f29fa4a741bf5a94137d9df95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Materials/colormap.mat using Guid(f96dcb4f29fa4a741bf5a94137d9df95) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2336d0754ede746e9628fab6a7c87337') in 0.0127045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90f0dc5b4169f48c5f33277dd9deb065 DependenciesID=ddf1be5c61d4013533c50d806173f723 StaticDependenciesID=32aa1c68f2934d7e6ab56002d02992cc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/coin.fbx
+  importAddress: Guid(d5d69ea6467b8944383c3759895c06c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/coin.fbx using Guid(d5d69ea6467b8944383c3759895c06c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '194231c3cdb4be67679b226f0f06bf65') in 0.0292521 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=459f9a9095261e3cc7642a62b15f2c69 DependenciesID=9a62ba7eb0cb7b0d452a9bb1eb339aeb StaticDependenciesID=b3658b4b921a8adfd96f359bbd47efbc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_huge_green.fbx
+  importAddress: Guid(a544c992356bb84408e525c0d62c3c20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_huge_green.fbx using Guid(a544c992356bb84408e525c0d62c3c20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_huge_green.fbx)
+ -> (Import Result ID: '4dd0829a71c4d394a5d3842f6089b71c') in 0.0215198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53f5f104ae4de0a32f9de01955659f8d DependenciesID=96e915fa3127ada96801446f8b80c0e3 StaticDependenciesID=845b71613eef3493f7cb21ca5bf29a7c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_empty.fbx
+  importAddress: Guid(2ba60779983e18f4d88960f3f21fa186) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_empty.fbx using Guid(2ba60779983e18f4d88960f3f21fa186) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/mug_empty.fbx)
+ -> (Import Result ID: '3e147d53030270df20412c32910808ed') in 0.0202608 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd93e209fa51ac2ceb55e892332f91d1 DependenciesID=c898fdde3e4be94c4687c8a1a8bbfea3 StaticDependenciesID=e6a5f950b0e02e744b6240a8aca1bc7f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/Monsters/Slime/Materials/BodySlimeFireLv1.mat
+  importAddress: Guid(64288cdb1afa2de40814edc5c800c576) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/Monsters/Slime/Materials/BodySlimeFireLv1.mat using Guid(64288cdb1afa2de40814edc5c800c576) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9c68c22f1331733005df05862cd79aeb') in 0.0113475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77774841cddee4feb501954d7071f672 DependenciesID=f81fe90f69351a9941513b1af5ee15ea StaticDependenciesID=8198dc72e6b22c6eab1cbddce6518914 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/BulletHellTemplate/Res/FX/VFX/ToxicBubble/Material/BubbleMat.mat
+  importAddress: Guid(58225c1b810c59243a87160514a9f478) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/Res/FX/VFX/ToxicBubble/Material/BubbleMat.mat using Guid(58225c1b810c59243a87160514a9f478) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2ebf234c9b60a683aa51c75f063eb492') in 0.0152731 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=498a7c63ff2a21e637d98708f2b147a5 DependenciesID=80f1686ccecd4bd87294aa125faca54e StaticDependenciesID=ac366704c7276a4457c42ad016c59f3a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/character-human.fbx
+  importAddress: Guid(5a8fe7dcea08c5b4caad6b9461bb284e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/character-human.fbx using Guid(5a8fe7dcea08c5b4caad6b9461bb284e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '17f6ab1c90f6affb197c1d5dec45b961') in 0.0662259 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3436f5f2fe46362008f5312030dfce4c DependenciesID=d6de2c6c052853848791860c9cf7ec52 StaticDependenciesID=2a15ec393e4a00db181228a551b0ad6e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 53
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/barrel.fbx
+  importAddress: Guid(58dc5b43e1f946a4a88473b754607566) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/barrel.fbx using Guid(58dc5b43e1f946a4a88473b754607566) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b219182ea5dbb15bfb028389e8c7b089') in 0.0203622 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ed314ecf6ff034b6954199e75eff4a6 DependenciesID=b50f30e55ae68c4ab47aa7724d25c460 StaticDependenciesID=30c56795dc9143784ce1ae57aaa96372 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/Monsters/Mushnub/Mushnub.fbx
+  importAddress: Guid(6570a1a52eb1b8446a39cc069c5dbecb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/Monsters/Mushnub/Mushnub.fbx using Guid(6570a1a52eb1b8446a39cc069c5dbecb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4c59ea63d718a04a8f89fd4c8d830383') in 0.0299993 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9b6357fd51dd3c7a872a8e96676f00f DependenciesID=d8806e2d25ad47d107c8cc3b994f98e1 StaticDependenciesID=e3ffeb78a296d7caccbedf157560efb8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Skeleton Warrior/Models/Sword.fbx
+  importAddress: Guid(67a36527d614a8c4c8154d2a982f2bba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/Characters/Skeleton Warrior/Models/Sword.fbx using Guid(67a36527d614a8c4c8154d2a982f2bba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'edd877fa8a8bd012e5c9bff34e9b3057') in 0.0276871 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1430c4e5b4f2846fec01b91d0ec37596 DependenciesID=af1601ffb37013abc9fdf7acb066de51 StaticDependenciesID=889ec7abb12f93c41b4c4951d012901c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Models/stairs-corner-inner.fbx
+  importAddress: Guid(e36b1087cea5bb849a87bfca043fd42c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniArena/Models/stairs-corner-inner.fbx using Guid(e36b1087cea5bb849a87bfca043fd42c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2606bcaaf8b8634465bae69d260f065a') in 0.0222159 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f292630631a899da27dc9194b4697411 DependenciesID=86835d9d64ab76a02401eb7fb0894444 StaticDependenciesID=70325877113b4bb9f26b716d1a2b0822 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/shield_round.fbx
+  importAddress: Guid(0d6c71360f101504fbf155a37a408bb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/shield_round.fbx using Guid(0d6c71360f101504fbf155a37a408bb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/shield_round.fbx)
+ -> (Import Result ID: 'ad2c58eef35933de2f48f942e26f8c8a') in 0.0253666 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b48f74dedac810266b613a244e9a5acf DependenciesID=4c1c1551a5a44bacac11d630aa485735 StaticDependenciesID=bb7fc6163f95fda618370f381402fd1d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Materials/Crate - URP.mat
+  importAddress: Guid(3b5cc91c3bf8cf74391252247f52fb59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Examples & Extras/Materials/Crate - URP.mat using Guid(3b5cc91c3bf8cf74391252247f52fb59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6de9dc3d59195b0f17f5d3d1757b6a54') in 1.5622782 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f14bef6d60bd59a80c464164d7650164 DependenciesID=4c581f41d6184498198e4493f7137cc3 StaticDependenciesID=cdf6e458c42e2af235baa43bf8b8b891 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/spellbook_closed.fbx
+  importAddress: Guid(88a03d2ad88dd8f418a07f9aa5f431ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/spellbook_closed.fbx using Guid(88a03d2ad88dd8f418a07f9aa5f431ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/spellbook_closed.fbx)
+ -> (Import Result ID: '28a4cc259565a0980faa61803b9dd879') in 0.019418 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d8e8ad1125eb23926f2d984ce5eda3d DependenciesID=990801b25146784b7517bf058b109d1e StaticDependenciesID=df1ac4004c3976cfeb87a4eba1e20002 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Skeleton Warrior/Models/DarkSteel.mat
+  importAddress: Guid(e6f9f056bdb7f7545b38ef6e15a2ec0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/Characters/Skeleton Warrior/Models/DarkSteel.mat using Guid(e6f9f056bdb7f7545b38ef6e15a2ec0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '79cf2c785f0873c17002615b8e87d971') in 0.0126244 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7864cf3f68044e380884550183a45724 DependenciesID=6307de52d4759a04b0b6851ea3285b5e StaticDependenciesID=d91ca9118aeef325cee5cfcf44ce92d4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_large_blue.fbx
+  importAddress: Guid(ce55519baa5e79442aa049df69dd5788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_large_blue.fbx using Guid(ce55519baa5e79442aa049df69dd5788) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/BulletHellTemplate/ThirdPartyResources/3DModels/KayKit - Adventurers/Models/Accessories/potion_large_blue.fbx)
+ -> (Import Result ID: '170a23661411d4d38fdac4fab469b5d3') in 0.017781 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66627c79d26078d3cfd02d8daae2b312 DependenciesID=c01bf949ae9b5c89f4180739b361a080 StaticDependenciesID=f170d26de6f57b31eb0b44f006f5cd39 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/BulletHellTemplate/Res/Effects/DaggerEffect/Mesh/BulletMesh 1.fbx
+  importAddress: Guid(2b2f6aa6fb550ab43be76509e7c5f0fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/Res/Effects/DaggerEffect/Mesh/BulletMesh 1.fbx using Guid(2b2f6aa6fb550ab43be76509e7c5f0fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '97203c8583f48fddf9674d59011fec78') in 0.0560024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f37ef567a1858b0d860cc31406adcec6 DependenciesID=5a83acd1e160814f5c8f43b5e51140aa StaticDependenciesID=f131325a6f88be1918c9c1810a8ff9e7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/dirt.fbx
+  importAddress: Guid(a886fe0716e10664095898a4a50c469b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Models/dirt.fbx using Guid(a886fe0716e10664095898a4a50c469b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3f90340a7982107f2361798dd11adda2') in 0.0172283 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a69d69cd449c5d196ff3263f5c4fe853 DependenciesID=34c8b6aa390c018342ce792e353a2425 StaticDependenciesID=11860ec6b0b013ac141432b883a084aa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.EditorTests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.FilmInternalUtilities.Tests.dll at Library/ScriptAssemblies/Unity.FilmInternalUtilities.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Toonshader.EditorTests.dll at Library/ScriptAssemblies/Unity.Toonshader.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Apple.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Apple.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.AppleMacos.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.AppleMacos.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.Security.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.Security.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.Purchasing.WinRT.dll at Library/ScriptAssemblies/UnityEngine.Purchasing.WinRT.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Symbol file LoadedFromMemory is not a mono symbol file
+'Assets/BulletHellTemplate/ThirdPartyResources/Tools/UIEffect-5.9.6/Packages/src/Runtime/Timeline/Base/UIEffectTimelineUtils.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/BulletHellTemplate/ThirdPartyResources/Tools/UIEffect-5.9.6/Packages/src/Runtime/Timeline/Base/UIEffectTimelineUtils.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 6.33 ms, found 7 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.257 seconds
+Domain Reload Profiling: 2427ms
+	BeginReloadAssembly (291ms)
+		DisableScriptedObjects (28ms)
+		CreateAndSetChildDomain (100ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (756ms)
+		LoadAssemblies (591ms)
+		AnalyzeDomain (246ms)
+			TypeCache.Refresh (7ms)
+			BuildScriptInfoCaches (219ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (1258ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			BeforeProcessingInitializeOnLoad (253ms)
+			ProcessInitializeOnLoadAttributes (486ms)
+			ProcessInitializeOnLoadMethodAttributes (286ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 6.15 ms, found 7 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9054 unused Assets / (6.8 MB). Loaded Objects now: 9958.
+Memory consumption went from 196.5 MB to 189.7 MB.
+Total: 13.290600 ms (FindLiveObjects: 0.804000 ms CreateObjectMapping: 0.456200 ms MarkObjects: 9.703200 ms  DeleteObjects: 2.326400 ms)
+
+Prepare: number of updated asset objects reloaded= 0

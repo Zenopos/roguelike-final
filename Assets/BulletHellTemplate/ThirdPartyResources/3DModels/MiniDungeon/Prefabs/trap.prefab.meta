@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 89b018a174e621045b3ce770feaf0509
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/3DModels/MiniDungeon/Prefabs/trap.prefab
+  uploadId: 816960

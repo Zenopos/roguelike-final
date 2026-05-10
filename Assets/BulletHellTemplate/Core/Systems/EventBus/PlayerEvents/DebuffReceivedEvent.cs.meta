@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d64f94f5bb3f05d4ebda4d0a1cb9e3ea
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/DebuffReceivedEvent.cs
+  uploadId: 816960

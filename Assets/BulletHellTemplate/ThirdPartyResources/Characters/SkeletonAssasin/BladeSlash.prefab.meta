@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 60f0e1bc8d58e904fa4fdbb69179ce64
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonAssasin/BladeSlash.prefab
+  uploadId: 816960

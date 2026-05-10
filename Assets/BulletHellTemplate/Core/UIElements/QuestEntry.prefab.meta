@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3f762fb2b8ee9134280d6140ea5b94eb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/UIElements/QuestEntry.prefab
+  uploadId: 816960

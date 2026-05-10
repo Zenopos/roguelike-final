@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: f42ec87a870e45b4c8707ae0a4f09fcc
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerEnergyChangedEvent.cs
+  uploadId: 816960

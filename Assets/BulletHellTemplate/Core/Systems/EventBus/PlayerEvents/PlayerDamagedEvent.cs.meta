@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 25f14cb5f45091242a98d77ac0e630e9
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerDamagedEvent.cs
+  uploadId: 816960

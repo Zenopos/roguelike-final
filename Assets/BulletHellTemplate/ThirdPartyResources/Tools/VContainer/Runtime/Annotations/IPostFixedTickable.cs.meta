@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 2bf16fe4c16a465b8a8f1d68a8685e11
+timeCreated: 1612009787
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/Runtime/Annotations/IPostFixedTickable.cs
+  uploadId: 816960

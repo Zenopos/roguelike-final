@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a57c3ee15d15b5248a8751a50c243016
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/OfflineSync/OfflineCharacterHandler.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c6c213e6b8fb0cd42a04fa635caa33ec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Settings/Mobile_Renderer 1.asset
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b93798668c3d2474a94ad58b29ba814e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Scenes/Home/LightingData.asset
+  uploadId: 816960

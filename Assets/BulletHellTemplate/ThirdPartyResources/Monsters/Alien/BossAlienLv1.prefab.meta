@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 87cea93d9e5fab545a7242a71ab9ca3b
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Monsters/Alien/BossAlienLv1.prefab
+  uploadId: 816960

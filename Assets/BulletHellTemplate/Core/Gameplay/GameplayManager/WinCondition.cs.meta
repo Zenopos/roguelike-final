@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9ac14b144f8c0914985e4969fba5435d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/GameplayManager/WinCondition.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6153863aeb5bb1b49a407e556040941e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/AnimController/Action_Dummy/Skill_0.anim
+  uploadId: 816960

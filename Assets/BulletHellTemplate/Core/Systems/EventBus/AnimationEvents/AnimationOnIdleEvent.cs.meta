@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b1cd63f28e1e7b546af824d9a778a645
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/AnimationEvents/AnimationOnIdleEvent.cs
+  uploadId: 816960

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 83153214e0e00ef4685a95b983ffad7c
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/Samples~/GuardAI/GuardAI.unity
+  uploadId: 816960

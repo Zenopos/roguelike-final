@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9d98f96b4c1d9b3458e7e254037bd7b2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UIElements/Mailbox/MailEntry.prefab
+  uploadId: 816960

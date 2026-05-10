@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: ab2bc1e40d6181e46b91125faa73272e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/PlayerDashEvent.cs
+  uploadId: 816960

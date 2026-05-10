@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: e58661d6b2b63db4ea9d8631be4c7052
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/MenuEvents/MenuCharacterUpgradedEvent.cs
+  uploadId: 816960

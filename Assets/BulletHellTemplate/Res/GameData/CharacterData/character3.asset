@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e8463ac8c2de284e8e4f862016807f0, type: 3}
+  m_Name: character3
+  m_EditorClassIdentifier: 
+  characterName: Tidebone
+  characterNameTranslated:
+  - LanguageId: en
+    Translate: Tidebone
+  - LanguageId: pt
+    Translate: Tidebone
+  - LanguageId: zh
+    Translate: "\u6CF0\u5FB7\u90A6"
+  - LanguageId: ja
+    Translate: "\u30BF\u30A4\u30C9\u30DC\u30FC\u30F3"
+  - LanguageId: ko
+    Translate: "\uD0C0\uC774\uB4DC\uBCF8"
+  characterDescription: A skeletal marksman infused with watery essence, Tidebone
+    fires precise aquatic blasts, unleashing waves of bullets in focused bursts or
+    deadly whirlpools around him.
+  characterDescriptionTranslated:
+  - LanguageId: en
+    Translate: A skeletal marksman infused with watery essence, Tidebone fires precise
+      aquatic blasts, unleashing waves of bullets in focused bursts or deadly whirlpools
+      around him.
+  - LanguageId: pt
+    Translate: "Um atirador esquel\xE9tico infundido com ess\xEAncia aqu\xE1tica,
+      Tidebone dispara rajadas precisas de \xE1gua, liberando ondas de balas em explos\xF5es
+      focadas ou redemoinhos mortais ao seu redor."
+  - LanguageId: zh
+    Translate: "\u4E00\u4E2A\u88AB\u6C34\u5143\u7D20\u6CE8\u5165\u7684\u9AB7\u9AC5\u67AA\u624B\uFF0C\u6CF0\u5FB7\u90A6\u53D1\u5C04\u7CBE\u51C6\u7684\u6C34\u5F39\uFF0C\u5728\u96C6\u4E2D\u7206\u53D1\u4E2D\u91CA\u653E\u5B50\u5F39\u6D6A\u6F6E\u6216\u81F4\u547D\u7684\u6F29\u6DA1\u3002"
+  - LanguageId: ja
+    Translate: "\u6C34\u306E\u529B\u3092\u5BBF\u3057\u305F\u9AB8\u9AA8\u306E\u5C04\u6483\u624B\u3001\u30BF\u30A4\u30C9\u30DC\u30FC\u30F3\u306F\u6B63\u78BA\u306A\u6C34\u6D41\u5F3E\u3092\u653E\u3061\u3001\u96C6\u4E2D\u7832\u706B\u3084\u81F4\u547D\u7684\u306A\u6E26\u6F6E\u3067\u6575\u3092\u8972\u3046\u3002"
+  - LanguageId: ko
+    Translate: "\uBB3C\uC758 \uC815\uC218\uB97C \uB2F4\uC740 \uD574\uACE8 \uC800\uACA9\uC218
+      \uD0C0\uC774\uB4DC\uBCF8\uC740 \uC815\uAD50\uD55C \uC218\uB958\uD0C4\uC744
+      \uBC1C\uC0AC\uD558\uBA70, \uC9D1\uC911 \uC0AC\uACA9\uC774\uB098 \uCE58\uBA85\uC801\uC778
+      \uC18C\uC6A9\uB3CC\uC774\uB85C \uC801\uC744 \uD729\uC4F4\uB2E4."
+  characterId: 2
+  characterType: {fileID: 11400000, guid: c08ae259cecf3ea40b589b48425c6e4b, type: 2}
+  icon: {fileID: 21300000, guid: 1983b2b248414814bb339636410a822f, type: 3}
+  tierIcon: {fileID: 21300000, guid: 29236eb257e878843a35747362f2a8b1, type: 3}
+  characterClassType: Shooter
+  characterClassTranslated:
+  - LanguageId: en
+    Translate: Shooter
+  - LanguageId: pt
+    Translate: Atirador
+  - LanguageId: zh
+    Translate: "\u5C04\u624B"
+  - LanguageId: ja
+    Translate: "\u30B7\u30E5\u30FC\u30BF\u30FC"
+  - LanguageId: ko
+    Translate: "\uC288\uD130"
+  characterClassIcon: {fileID: 21300000, guid: 2943c1195c8d82e4e97b25d782c5c3d1, type: 3}
+  characterRarity: 3
+  characterModel: {fileID: 8905408336158646379, guid: 3313e04a46c8d834597680642e2f0d79,
+    type: 3}
+  characterSkins:
+  - skinIcon: {fileID: 21300000, guid: 1983b2b248414814bb339636410a822f, type: 3}
+    skinName: Tidebone
+    skinNameTranslated:
+    - LanguageId: en
+      Translate: Tidebone
+    - LanguageId: pt
+      Translate: Tidebone
+    - LanguageId: zh
+      Translate: "\u6CF0\u5FB7\u90A6"
+    - LanguageId: ja
+      Translate: "\u30BF\u30A4\u30C9\u30DC\u30FC\u30F3"
+    - LanguageId: ko
+      Translate: "\uD0C0\uC774\uB4DC\uBCF8"
+    skinCharacterModel: {fileID: 8905408336158646379, guid: 3313e04a46c8d834597680642e2f0d79,
+      type: 3}
+    isUnlocked: 1
+    unlockCurrencyId: 
+    unlockPrice: 0
+  - skinIcon: {fileID: 21300000, guid: 1983b2b248414814bb339636410a822f, type: 3}
+    skinName: Golden Tidebone
+    skinNameTranslated: []
+    skinCharacterModel: {fileID: 8905408336158646379, guid: bee65415ba1aadf419b57b7c9e11e35e,
+      type: 3}
+    isUnlocked: 0
+    unlockCurrencyId: DM
+    unlockPrice: 500
+  autoAttack: {fileID: 11400000, guid: 34549be6d5c46e34493c5b74242de5c9, type: 2}
+  skills:
+  - {fileID: 11400000, guid: 2f676fbdce88e5f4f9986037bf69e4b7, type: 2}
+  - {fileID: 11400000, guid: eed8cab084aaccb47b47a36f8a8f0d81, type: 2}
+  - {fileID: 11400000, guid: 66ddb6256e9f85242828e5b8fb6dd8fa, type: 2}
+  itemSlots:
+  - Head
+  - Armor
+  - Pants
+  - Shoes
+  runeSlots:
+  - Rune Universal
+  - Rune Defense
+  - Rune Attack
+  - Rune Support
+  isUnlock: 0
+  baseStats:
+    baseHP: 750
+    baseHPRegen: 2
+    baseHPLeech: 0.01
+    baseMP: 100
+    baseMPRegen: 3
+    baseDamage: 65
+    baseAttackSpeed: 1.6
+    baseCooldownReduction: 0
+    baseCriticalRate: 0.5
+    baseCriticalDamageMultiplier: 2
+    baseDefense: 0
+    baseShield: 0
+    baseMoveSpeed: 2.2
+    baseCollectRange: 2
+    baseMaxStats: 3
+    baseMaxSkills: 3
+  maxLevel: 10
+  statsPercentageIncreaseByLevel: 0.05
+  expCalculationMethod: 1
+  initialExp: 20
+  finalExp: 500
+  expPerLevel: 140000001d000000290000003a0000005400000078000000ab000000f50000005e010000f4010000
+  currencyId: UP
+  upgradeCostPerLevel: 1900000026000000390000005500000081000000c200000024010000b901000098020000e8030000
+  initialUpgradeCost: 25
+  finalUpgradeCost: 1000
+  upgradeCostCalculationMethod: 1
+  statUpgrades:
+  - upgradeName: Hp Max
+    upgradeNameTranslated: []
+    statType: 0
+    upgradeMaxLevel: 5
+    upgradeAmounts:
+    - 100
+    - 100
+    - 100
+    - 100
+    - 100
+    upgradeCosts: c8000000bc020000dc05000088130000e02e000008520000
+    upgradeIcon: {fileID: 21300000, guid: 8cc6b8c9d6c036e4e814b5dc5e7e7ee3, type: 3}
+    currencyTag: GO
+  - upgradeName: Damage Plus
+    upgradeNameTranslated: []
+    statType: 5
+    upgradeMaxLevel: 5
+    upgradeAmounts:
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    upgradeCosts: c8000000bc020000dc05000088130000e02e000008520000
+    upgradeIcon: {fileID: 21300000, guid: 7e1384cc47294ad438fe1d2bc8f868a0, type: 3}
+    currencyTag: GO
+  - upgradeName: Collector
+    upgradeNameTranslated: []
+    statType: 13
+    upgradeMaxLevel: 5
+    upgradeAmounts:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    upgradeCosts: 0000000000000000000000000000000000000000
+    upgradeIcon: {fileID: 21300000, guid: 4327535cf4375bd458312464b38a001c, type: 3}
+    currencyTag: GO
+  - upgradeName: More Stats
+    upgradeNameTranslated: []
+    statType: 14
+    upgradeMaxLevel: 2
+    upgradeAmounts:
+    - 1
+    - 1
+    upgradeCosts: 0000000000000000
+    upgradeIcon: {fileID: 21300000, guid: 7e1384cc47294ad438fe1d2bc8f868a0, type: 3}
+    currencyTag: GO
+  - upgradeName: More Skills
+    upgradeNameTranslated: []
+    statType: 15
+    upgradeMaxLevel: 2
+    upgradeAmounts:
+    - 1
+    - 1
+    upgradeCosts: 0000000000000000
+    upgradeIcon: {fileID: 21300000, guid: 4cbe8b484af4177408535d945b02ee66, type: 3}
+    currencyTag: GO

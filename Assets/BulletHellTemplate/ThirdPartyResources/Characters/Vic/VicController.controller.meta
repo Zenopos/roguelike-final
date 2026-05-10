@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7340f98a2f3e5744e83a9f0515296b0b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Vic/VicController.controller
+  uploadId: 816960

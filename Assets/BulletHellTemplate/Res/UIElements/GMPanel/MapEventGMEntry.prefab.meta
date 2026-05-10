@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ce738d1dc070d2948b4a02ff7ae0d153
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/UIElements/GMPanel/MapEventGMEntry.prefab
+  uploadId: 816960

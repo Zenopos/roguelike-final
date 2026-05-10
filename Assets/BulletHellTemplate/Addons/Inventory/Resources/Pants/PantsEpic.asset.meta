@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b12c1dcdda2560c41a489fca473ffd94
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Inventory/Resources/Pants/PantsEpic.asset
+  uploadId: 816960

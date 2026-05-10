@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5c77d6bddbd62c54696f10533d917dd8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/Vic/ArcherAA.asset
+  uploadId: 816960

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 7fdf31a52ddee7a4487b91e20441ad22
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterSkill/MonsterOrbitManager.cs
+  uploadId: 816960

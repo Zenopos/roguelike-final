@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 623b10114185fb845812fa81c8888341
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/Inventory/Resources/ItemSlotEntryPrefab.prefab
+  uploadId: 816960

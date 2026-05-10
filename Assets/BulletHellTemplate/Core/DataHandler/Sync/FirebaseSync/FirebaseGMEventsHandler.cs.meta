@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 738303e51c4d47943970b31f7521450b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/FirebaseSync/FirebaseGMEventsHandler.cs
+  uploadId: 816960

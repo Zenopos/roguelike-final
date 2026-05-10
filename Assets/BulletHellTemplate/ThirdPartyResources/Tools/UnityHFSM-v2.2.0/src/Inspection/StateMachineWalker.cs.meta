@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 8ffe3bcb8a84400eaa92a09734cbb3b5
+timeCreated: 1742812257
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/UnityHFSM-v2.2.0/src/Inspection/StateMachineWalker.cs
+  uploadId: 816960

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2f676fbdce88e5f4f9986037bf69e4b7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Characters/SkeletonGunner/TripleWaterShot.asset
+  uploadId: 816960

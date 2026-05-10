@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bb53538a58209614794a88113c6a4a4b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/Sparkles/Materials/Sparkle_Mat.mat
+  uploadId: 816960

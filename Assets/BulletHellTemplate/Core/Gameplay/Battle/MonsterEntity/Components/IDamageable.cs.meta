@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5920cab1c1e610b4ca70e852154432bd
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Gameplay/Battle/MonsterEntity/Components/IDamageable.cs
+  uploadId: 816960

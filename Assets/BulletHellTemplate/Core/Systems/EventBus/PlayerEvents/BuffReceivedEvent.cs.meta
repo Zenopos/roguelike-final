@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9cc04e62bea64ba4294eb7b3c09fce8e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/EventBus/PlayerEvents/BuffReceivedEvent.cs
+  uploadId: 816960

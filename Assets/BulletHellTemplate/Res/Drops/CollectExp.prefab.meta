@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 83e631afcca5b984f96ded292bbb4343
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Drops/CollectExp.prefab
+  uploadId: 816960

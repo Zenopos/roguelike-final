@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 83f399b5c774ceb4f9ad0fe59201ee36
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/HitFolder2/Prefabs/vfx_Explosion2.prefab
+  uploadId: 816960

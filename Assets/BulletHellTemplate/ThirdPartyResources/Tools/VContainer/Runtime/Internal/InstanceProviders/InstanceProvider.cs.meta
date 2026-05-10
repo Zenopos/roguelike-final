@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: d7f72f5485924ec19d7761e215e23a16
+timeCreated: 1637903141
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/Runtime/Internal/InstanceProviders/InstanceProvider.cs
+  uploadId: 816960

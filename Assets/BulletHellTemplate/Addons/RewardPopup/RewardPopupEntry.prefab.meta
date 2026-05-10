@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 06fccb07b67383b4cb7ceee0cb17e6ff
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Addons/RewardPopup/RewardPopupEntry.prefab
+  uploadId: 816960

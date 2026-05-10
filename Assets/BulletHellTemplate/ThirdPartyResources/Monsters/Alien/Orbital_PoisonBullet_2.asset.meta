@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 306b043c0d6a4a943898676fc78cb148
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Monsters/Alien/Orbital_PoisonBullet_2.asset
+  uploadId: 816960

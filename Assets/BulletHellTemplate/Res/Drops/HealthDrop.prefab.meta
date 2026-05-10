@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d45af523e5bad624aab6a5149666d262
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Drops/HealthDrop.prefab
+  uploadId: 816960

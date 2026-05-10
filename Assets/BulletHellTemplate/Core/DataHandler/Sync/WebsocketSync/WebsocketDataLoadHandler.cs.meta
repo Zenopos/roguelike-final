@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: df370d5d71689d84eac8a9f63e2762d5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/Sync/WebsocketSync/WebsocketDataLoadHandler.cs
+  uploadId: 816960

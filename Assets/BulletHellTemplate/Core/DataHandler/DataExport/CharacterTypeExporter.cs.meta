@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 25f2b6326f49eec42a98c5479bfe7552
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/DataHandler/DataExport/CharacterTypeExporter.cs
+  uploadId: 816960

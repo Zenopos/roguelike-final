@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1453c55bfa23a94ab8d1e05e91dd396
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/CharacterFace/Eyes/Eye1/Materials/ClosedL.mat
+  uploadId: 816960

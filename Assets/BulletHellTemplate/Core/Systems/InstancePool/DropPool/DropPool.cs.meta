@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9558bcff371139b47876b94518e364c3
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Core/Systems/InstancePool/DropPool/DropPool.cs
+  uploadId: 816960

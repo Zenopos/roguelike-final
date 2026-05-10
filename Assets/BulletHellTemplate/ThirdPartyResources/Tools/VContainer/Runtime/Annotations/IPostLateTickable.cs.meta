@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: dcd967d55bd245408860956770845c3d
+timeCreated: 1612009947
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Tools/VContainer/Runtime/Annotations/IPostLateTickable.cs
+  uploadId: 816960

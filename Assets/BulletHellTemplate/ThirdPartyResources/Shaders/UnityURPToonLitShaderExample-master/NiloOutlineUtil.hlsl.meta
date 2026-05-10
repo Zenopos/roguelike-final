@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 67aec556b037a9f49a845f7cc741ec0a
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Shaders/UnityURPToonLitShaderExample-master/NiloOutlineUtil.hlsl
+  uploadId: 816960

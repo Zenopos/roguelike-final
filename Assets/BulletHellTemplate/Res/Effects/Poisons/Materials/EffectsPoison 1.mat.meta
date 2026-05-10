@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 55217961b4b7a5d4e88753cc99a2e4fa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/Effects/Poisons/Materials/EffectsPoison
+    1.mat
+  uploadId: 816960

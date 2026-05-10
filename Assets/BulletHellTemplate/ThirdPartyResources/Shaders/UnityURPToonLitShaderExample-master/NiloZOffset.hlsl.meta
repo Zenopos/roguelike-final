@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8b233546690761e41af8a4e23df1d91c
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/ThirdPartyResources/Shaders/UnityURPToonLitShaderExample-master/NiloZOffset.hlsl
+  uploadId: 816960

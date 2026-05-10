@@ -1,0 +1,18 @@
+﻿<Solution>
+  <Project Path="VContainer.csproj" />
+  <Project Path="ColyseusSDK.csproj" />
+  <Project Path="UniTask.Linq.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Colyseus.Editor.Tests.csproj" />
+  <Project Path="UniTask.csproj" />
+  <Project Path="Coffee.UIEffect.csproj" />
+  <Project Path="UnityHFSM.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Coffee.UIEffect.Editor.csproj" />
+  <Project Path="UniTask.Editor.csproj" />
+  <Project Path="Coffee.UIEffect.EditorTests.csproj" />
+  <Project Path="VContainer.Editor.csproj" />
+  <Project Path="UniTask.DOTween.csproj" />
+  <Project Path="UniTask.TextMeshPro.csproj" />
+  <Project Path="UniTask.Addressables.csproj" />
+</Solution>

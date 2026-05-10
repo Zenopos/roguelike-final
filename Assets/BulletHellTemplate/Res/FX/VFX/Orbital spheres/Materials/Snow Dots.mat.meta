@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d6142eda9594bc0489b1e0a946af0e7a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 293814
+  packageName: BulletHell Elemental Template
+  packageVersion: 1.5.0
+  assetPath: Assets/BulletHellTemplate/Res/FX/VFX/Orbital spheres/Materials/Snow
+    Dots.mat
+  uploadId: 816960
